@@ -24,9 +24,9 @@ function App() {
           type="text"
           value={task}
           onChange={(e) => setTask(e.target.value)}
-          placeholder="Yeni görev ekle..."
+          placeholder="Add new task..."
         />
-        <button onClick={addTask}>Ekle</button>
+        <button onClick={addTask}>Add</button>
       </div>
       <ul>
         {tasks.map((t, index) => (
